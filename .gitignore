@@ -3,7 +3,6 @@
 *
 !.gitignore
 !README.md
-!PUBLISH.md
 !run_review.py
 !prepare_manifest.py
 !uvrh5_axis_policy.py
