@@ -1,0 +1,24 @@
+# Publish only the reviewed source and documentation below.
+# New files stay excluded until explicitly added to this allowlist.
+*
+!.gitignore
+!README.md
+!PUBLISH.md
+!run_review.py
+!prepare_manifest.py
+!uvrh5_axis_policy.py
+!uvrh5_csv_restore.py
+!uvrh5_drag.py
+!uvrh5_exports.py
+!uvrh5_geometry.py
+!uvrh5_labels.py
+!uvrh5_proposals.py
+!uvrh5_scene.py
+!uvrh5_sessions.py
+!uvrh5_slicer.py
+!uvrh5_storage.py
+!uvrh5_surface.py
+!uvrh5_volume_axis.py
+!examples/
+examples/*
+!examples/cases.example.json

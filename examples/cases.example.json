@@ -1,0 +1,23 @@
+{
+  "label_schema": {
+    "Radius": 1,
+    "Ulna": 2,
+    "Lunate": 3
+  },
+  "carpal_label_values": [3],
+  "cases": [
+    {
+      "case_id": "EXAMPLE_CASE_001",
+      "subject_id": "SUBJECT_A",
+      "side": "L",
+      "position": 1,
+      "condition": "unspecified",
+      "image_path": "../local_data/ct.nii.gz",
+      "label_path": "../local_data/labels.nii.gz",
+      "mesh_paths": {
+        "radius": "../local_data/radius.vtp",
+        "ulna": "../local_data/ulna.vtp"
+      }
+    }
+  ]
+}
